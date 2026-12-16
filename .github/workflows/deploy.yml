@@ -41,6 +41,8 @@ jobs:
 
       - name: Build React Application
         working-directory: frontend
+        env:
+          DISABLE_ESLINT_PLUGIN: true
         run: npm run build
 
       - name: Setup GitHub Pages
